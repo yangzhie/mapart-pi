@@ -1,0 +1,6 @@
+name: mapart-pi
+version: '1.0-SNAPSHOT'
+
+main: org.example.mapartPI.MapartPI
+api-version: '26.2'
+load: POSTWORLD
