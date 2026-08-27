@@ -1,4 +1,4 @@
-package org.yangzhie.mapartPI.database;
+package org.yangzhie.mapcel.database;
 
 import java.io.File;
 import java.sql.Connection;

@@ -1,6 +1,6 @@
-name: mapart-pi
+name: mapcel
 version: '${version}'
 
-main: org.example.mapartPI.MapartPI
+main: org.yangzhie.mapcel
 api-version: '26.2'
 load: POSTWORLD

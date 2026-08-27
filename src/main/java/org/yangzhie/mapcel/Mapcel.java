@@ -1,8 +1,8 @@
-package org.yangzhie.mapartPI;
+package org.yangzhie.mapcel;
 
 import org.bukkit.plugin.java.JavaPlugin;
 
-public final class MapartPI extends JavaPlugin {
+public final class Mapcel extends JavaPlugin {
     @Override
     public void onEnable() {
         // Plugin startup logic
