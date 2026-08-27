@@ -1,9 +1,8 @@
-package org.example.mapartPI;
+package org.yangzhie.mapartPI;
 
 import org.bukkit.plugin.java.JavaPlugin;
 
 public final class MapartPI extends JavaPlugin {
-
     @Override
     public void onEnable() {
         // Plugin startup logic

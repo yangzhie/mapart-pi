@@ -1,4 +1,4 @@
-package org.example.mapartPI.database;
+package org.yangzhie.mapartPI.database;
 
 import java.io.File;
 import java.sql.Connection;
